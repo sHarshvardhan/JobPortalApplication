@@ -1,7 +1,5 @@
 ﻿# JobPortalApplication
 
- # Job Portal Application
-
 ## Tech Stack
 Frontend: React
 Backend: Spring Boot
@@ -11,6 +9,7 @@ Database: PostgreSQL
 - Job posting
 - Job search
 - REST API integration
+
 
 
 
