@@ -147,7 +147,7 @@ This searches **both** the job title and description simultaneously for the give
 ## 📌 Pages & Navigation
 
 | Route | Component | Description |
-
+|---|---|---|
 | `/` | `AllPosts` | Browse all jobs with real-time search |
 | `/create` | `Create` | Form to post a new job |
 | `/edit` | `Edit` | Pre-populated form to update a job |
